@@ -1,0 +1,74 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar-custom {
+    background-color: lightcoral;
+}
+
+.foto-perfil {
+    width: 100%;
+    max-width: 320px;   
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+.form-register {
+    max-width: 400px;
+    width: 100%;
+    background-color:lightcoral;
+    padding:30px;
+    margin: auto;
+    margin-top:100px;
+    margin-bottom: 100px;
+    border-radius:4px;
+    color:black;
+    box-shadow: 7px 13px 37px #000;
+}
+
+.form-register h4 {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.inputs {
+    width: 100%;
+    background-color:aliceblue;
+    padding: 10px;
+    border-radius: 4px;
+    margin-bottom: 16px;
+    border: 1px solid #ccc;
+    font-size: 18px;
+
+}
+
+.alertas {
+    color: red;
+    width: 100%;
+    padding: 10px 15px;
+    margin-top: 10px;
+    border-radius: 5px;
+    font-size: 16px;
+    line-height: 20px;
+    text-align: left;
+    min-height: auto;
+    box-sizing: border-box;
+}
+
+.form-register button {
+    width: 100%;
+    background-color:black;
+    border: none;
+    padding: 12px;
+    color: white;
+    margin: 16px 0;
+    font-size: 16px;
+
+}
+/* el boton hará que se cambie el color del formulario */
+.form-register.alt-color {
+  background-color:lightblue;
+  color: white;
+}
